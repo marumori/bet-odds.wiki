@@ -9,7 +9,7 @@ Below is a snapshot of the data extraction.
 
 Glossary:
 1.Match ID is an unique ID and could be used for cross checking in attached URL.
-#www.hkjcodds.com/match_board/108115#
+www.hkjcodds.com/match_board/108115
 2.Pool Type ' HDC' refers to Handicap
 3.H='100@1.91 refers to Handicap_Home with 1.91
 4.A='100@1.93' refers to Handicap_Away with 1.93
